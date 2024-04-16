@@ -1,0 +1,37 @@
+# **UndefinedAPI**
+
+Welcome to the UndefinedAPI. This api adds util classes ontop of spigotmc to make more complex tasks easy and faster.
+
+## Imports
+
+If you are using maven you are able to add this to your `pom.xml`:
+
+```<repositories>
+<repository>
+  <id>undefinedapi-repo</id>
+  <name>UndefinedAPI</name>
+  <url>https://repo.undefinedcreation.com/repo</url>
+</repository>
+```
+
+```<repositories>
+<dependency>
+  <groupId>com.redmagic</groupId>
+  <artifactId>UndefinedAPI</artifactId>
+  <version>0.4.13</version>
+</dependency>
+```
+
+
+If you want to add it to your gradle project you are able to add this to your `build.gradle.kts`:
+
+```<repositories>
+maven {
+    name = "undefinedapiRepo"
+    url = uri("https://repo.undefinedcreation.com/repo")
+}
+```
+
+```<repositories>
+implementation("com.redmagic:UndefinedAPI:0.4.13")
+```
