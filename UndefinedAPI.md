@@ -1,8 +1,6 @@
-# **UndefinedAPI**
-
 Welcome to the UndefinedAPI. This api adds util classes ontop of spigotmc to make more complex tasks easy and faster.
 
-## Imports
+# Imports
 
 If you are using maven you are able to add this to your `pom.xml`:
 
@@ -34,4 +32,13 @@ maven {
 
 ```<repositories>
 implementation("com.redmagic:UndefinedAPI:0.4.13")
+```
+
+# Setup
+The setup for the api is very simple. When you are done adding it to your build tool. You need to create a new instance of the `UndefinedAPI` class in your onEnable. (See below)
+
+```kotlin
+override fun onEnable() {
+    UndefinedAPI(this) 
+}
 ```
