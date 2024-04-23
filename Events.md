@@ -1,6 +1,6 @@
 We are also changing how you can handle listening to events and creating custom events.
 
-[Source](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/event/Event.kt)
+More info and source code click [here](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/event/Event.kt)
 
 # Listening
 Inside of `Bukkit` you need to implement `Listener` and then register the class / method. We have changed this so you don't need to do that stuff (See below)
