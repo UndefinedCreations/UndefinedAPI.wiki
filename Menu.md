@@ -32,7 +32,10 @@ class FunMenu: UndefinedMenu("FUN", 27) {
 
 [Source](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt)
 
-The start of a paged GUI is similar to a normal menu (See above). So the start we are going to be doing quickly. You extend a class called `UndefinedPageMenu` then you give the `title`, `size` and you will see that you need to give a `List<ItemStack>` witch if the list of items you want to display. After that you need to extend `generateInventory` you **don't** use `createInventory` but you use [`createPagedInventory`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt#L144). When you have done that you need to create the back and next buttons you can do this using the [`setBackButton`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt#L226) and [`setNextButton`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt#L249) witch ask for [`PageButton`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/button/PageButton.kt#L12) witch need a `slot` and active `ItemStack` and a deactive `ItemStack` (See below)
+The start of a paged GUI is similar to a normal menu (See above). So the start we are going to be doing quickly. You extend a class called `UndefinedPageMenu` then you give the `title`, `size` and you will see that you need to give a `List<ItemStack>` witch if the list of items you want to display. After that you need to extend `generateInventory` you **don't** use `createInventory` but you use [`createPagedInventory`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt#L144). When you have done that you need to create the back and next buttons you can do this using the [`setBackButton`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt#L226) and [`setNextButton`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/UndefinedPageMenu.kt#L249) witch ask for [`PageButton`](https://github.com/UndefinedCreation/UndefinedAPI/blob/master/src/main/java/com/redmagic/undefinedapi/menu/page/button/PageButton.kt#L12) witch need a `slot` and active `ItemStack` and a deactive `ItemStack`. You are nearly done after that you have done the inventory you need to do the item interaction witch need to be done by extending `ClickData.() -> Unit` and this will run every time someone presses a item from the list. (See below)
+
+> [!NOTE]
+> Menu buttons still work with paged menus
 
 ``` kotlin
 class FunGui(list: List<ItemStack>): UndefinedPageMenu("Fun", MenuSize.LARGE, list) {
@@ -42,6 +45,10 @@ class FunGui(list: List<ItemStack>): UndefinedPageMenu("Fun", MenuSize.LARGE, li
         setNextButton(PageButton(53, ItemStack(Material.LIME_STAINED_GLASS_PANE), ItemStack(Material.GRAY_STAINED_GLASS_PANE)))
 
         setColumn(6, ItemBuilder(Material.LIGHT_GRAY_STAINED_GLASS_PANE).setName(" ").build())
+    }
+
+    override var clickData: ClickData.() -> Unit = {
+        println("DIAMONDS")
     }
 }
 ```
