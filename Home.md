@@ -42,3 +42,13 @@ override fun onEnable() {
     UndefinedAPI(this) 
 }
 ```
+
+# Documentation
+The rest of the documentation is in this wiki with source code links with more in depth information.
+
+*  [Encoding](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Encoding)
+*  [Events](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Events)
+*  [ItemBuilder](https://github.com/UndefinedCreation/UndefinedAPI/wiki/ItemBuilder)
+*  [Menu](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Menu)
+*  [Tasks](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Tasks)
+
