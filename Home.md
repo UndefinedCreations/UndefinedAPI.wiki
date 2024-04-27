@@ -2,6 +2,8 @@ Welcome to the UndefinedAPI. This api adds util classes ontop of spigotmc to mak
 
 # Imports
 
+Latest version: ![](https://repo.undefinedcreation.com/api/badge/latest/repo/com/redmagic/UndefinedAPI/)
+
 If you are using maven you are able to add this to your `pom.xml`:
 
 ```<repositories>
@@ -16,7 +18,7 @@ If you are using maven you are able to add this to your `pom.xml`:
 <dependency>
   <groupId>com.redmagic</groupId>
   <artifactId>UndefinedAPI</artifactId>
-  <version>0.4.13</version>
+  <version>VERSION</version>
 </dependency>
 ```
 
@@ -31,7 +33,7 @@ maven {
 ```
 
 ```<repositories>
-implementation("com.redmagic:UndefinedAPI:0.4.13")
+implementation("com.redmagic:UndefinedAPI:VERSION")
 ```
 
 # Setup
