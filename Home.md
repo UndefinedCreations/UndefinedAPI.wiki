@@ -1,6 +1,6 @@
 Welcome to the UndefinedAPI. This api adds util classes ontop of spigotmc to make more complex tasks easy and faster.
 
-If you want to read more documentation [Click here]{https://documentation.undefinedcreation.com/}
+If you want to read more documentation [Click here](https://documentation.undefinedcreation.com/)
 
 # Imports
 
