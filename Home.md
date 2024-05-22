@@ -53,4 +53,5 @@ The rest of the documentation is in this wiki with source code links with more i
 *  [ItemBuilder](https://github.com/UndefinedCreation/UndefinedAPI/wiki/ItemBuilder)
 *  [Menu](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Menu)
 *  [Tasks](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Tasks)
+*  [Logger](https://github.com/UndefinedCreation/UndefinedAPI/wiki/Logger)
 
