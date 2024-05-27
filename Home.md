@@ -1,7 +1,5 @@
 Welcome to the UndefinedAPI. This api adds util classes ontop of spigotmc to make more complex tasks easy and faster.
 
-If you want to read more documentation [Click here](https://documentation.undefinedcreation.com/)
-
 Discord: [![](https://dcbadge.limes.pink/api/server/https://discord.gg/NtWa9e3vv3?style=flat)](https://discord.gg/NtWa9e3vv3)
 
 # Imports
