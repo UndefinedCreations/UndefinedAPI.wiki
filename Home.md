@@ -21,6 +21,7 @@ If you are using maven you are able to add this to your `pom.xml`:
   <groupId>com.redmagic</groupId>
   <artifactId>UndefinedAPI</artifactId>
   <version>VERSION</version>
+  <classifier>mapped</classifier>
 </dependency>
 ```
 
@@ -35,7 +36,7 @@ maven {
 ```
 
 ```<repositories>
-implementation("com.redmagic:UndefinedAPI:VERSION")
+implementation("com.redmagic:UndefinedAPI:VERSION:mapped")
 ```
 
 # Setup
