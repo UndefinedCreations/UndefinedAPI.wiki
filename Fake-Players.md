@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This only works for 1.20.4+
+
 Default inside the spigot api there is not a way to spawn in fake players thats why i have added it to UndefinedAPI.
 
 # Creation
