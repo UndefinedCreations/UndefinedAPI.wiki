@@ -127,6 +127,19 @@ Now for an damage effect you can use `damageAnimation`. (See below)
 npc.damageAnimation()
 ```
 
+# Interaction
+To be listen to a interaction with a player you can use the `interact` method. (See below)
+```kotlin
+npc.interact {
+
+   when(actionType){
+       ClickType.LEFT_CLICK -> sendLog("Left click")
+       ClickType.RIGHT_CLICK -> sendLog("Right click")
+   }
+
+}
+```
+
 # Removing
 When you are done with the player you can remove it by using `kill` method. (See below)
 ```kotlin
