@@ -11,7 +11,7 @@ If you are using maven you are able to add this to your `pom.xml`:
 ```<repositories>
 <repository>
   <id>undefinedapi-repo</id>
-  <name>UndefinedAPI</name>
+  <name>Undefined</name>
   <url>https://repo.undefinedcreation.com/repo</url>
 </repository>
 ```
@@ -19,7 +19,7 @@ If you are using maven you are able to add this to your `pom.xml`:
 ```<repositories>
 <dependency>
   <groupId>com.redmagic</groupId>
-  <artifactId>UndefinedAPI</artifactId>
+  <artifactId>api</artifactId>
   <version>VERSION</version>
   <classifier>mapped</classifier>
 </dependency>
@@ -36,7 +36,7 @@ maven {
 ```
 
 ```<repositories>
-implementation("com.redmagic:UndefinedAPI:VERSION:mapped")
+implementation("com.redmagic:api:VERSION:mapped")
 ```
 
 # Setup
